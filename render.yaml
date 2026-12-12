@@ -1,0 +1,37 @@
+# Render Blueprint — deploys the NestJS API (https://render.com/docs/blueprint-spec)
+services:
+  - type: web
+    name: mawid-api
+    runtime: node
+    rootDir: backend
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm run start:prod
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: DB_SSL
+        value: "true"
+      - key: DB_SYNC
+        value: "true"
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGINS
+        sync: false
+      - key: APP_URL
+        sync: false
+      - key: RESEND_API_KEY
+        sync: false
+      - key: MAIL_FROM
+        value: Mawid <onboarding@resend.dev>
+      - key: CLINIC_TIMEZONE
+        value: Asia/Hebron
+      - key: SEED_DEMO
+        value: "true"

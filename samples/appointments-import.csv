@@ -1,0 +1,6 @@
+﻿clientEmail,providerEmail,serviceName,date,time,notes
+mona@example.com,sara@mawid.ps,استشارة عامة,2027-01-10,09:00,منقول من الدفتر الورقي
+yousef@example.com,omar@mawid.ps,تنظيف الأسنان,2027-01-10,10:00,
+rana@example.com,lina@mawid.ps,جلسة علاج طبيعي,2027-01-11,14:00,
+khaled@example.com,sara@mawid.ps,خطة تغذية,2027-01-15,09:00,يوم جمعة - الطبيبة لا تعمل
+unknown@example.com,sara@mawid.ps,استشارة عامة,2027-01-12,09:00,مراجع غير موجود
